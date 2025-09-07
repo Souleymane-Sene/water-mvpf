@@ -1,0 +1,6 @@
+CustomerID,Month,MonthlyConsumption,BilledConsumption
+CUST_1,2024-01,15,15
+CUST_2,2024-01,0,12
+CUST_3,2024-01,22,22
+CUST_4,2024-01,8,8
+CUST_5,2024-01,0,10
